@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QR · Revelación de Grado 2026-2027</title>
+<style>
+  :root { --rosa:#e84a8a; --dorado:#d9a441; --tinta:#222; }
+  * { box-sizing: border-box; }
+  body { font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif; margin:0; padding:24px; color:var(--tinta); background:#fff; }
+  h1 { text-align:center; color:var(--rosa); font-size:24px; margin:0 0 4px; }
+  .sub { text-align:center; color:var(--dorado); font-weight:bold; margin:0 0 20px; letter-spacing:1px; }
+  .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; max-width:900px; margin:0 auto; }
+  .card { border:3px dashed var(--rosa); border-radius:16px; padding:14px; text-align:center; page-break-inside:avoid; }
+  .card img { width:100%; max-width:220px; height:auto; }
+  .card .grupo { font-size:34px; font-weight:bold; color:var(--rosa); margin:4px 0 2px; }
+  .card .label { font-size:12px; color:#666; }
+  @media print {
+    body { padding:0; }
+    .card { border-color:#bbb; }
+    .grid { gap:10px; }
+  }
+</style>
+</head>
+<body>
+  <h1>🎓 Revelación de Grado</h1>
+  <p class="sub">CICLO ESCOLAR 2026 · 2027</p>
+  <div class="grid">
+    <div class="card"><img src="qr-1A.svg" alt="QR grupo 1A"><div class="grupo">1A</div><div class="label">Escanea para ver la tarjeta</div></div>
+    <div class="card"><img src="qr-2A.svg" alt="QR grupo 2A"><div class="grupo">2A</div><div class="label">Escanea para ver la tarjeta</div></div>
+    <div class="card"><img src="qr-2B.svg" alt="QR grupo 2B"><div class="grupo">2B</div><div class="label">Escanea para ver la tarjeta</div></div>
+    <div class="card"><img src="qr-3A.svg" alt="QR grupo 3A"><div class="grupo">3A</div><div class="label">Escanea para ver la tarjeta</div></div>
+    <div class="card"><img src="qr-3B.svg" alt="QR grupo 3B"><div class="grupo">3B</div><div class="label">Escanea para ver la tarjeta</div></div>
+  </div>
+</body>
+</html>
